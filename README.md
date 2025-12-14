@@ -1,2 +1,13 @@
-# Cr-detection
-2024project about Cr detection
+### 基于碳点荧光显影的 Cr(VI) 智能可视化检测
+
+## 项目简介
+通过碳点荧光传感器与机器学习方法，开发一个用于人体六价铬检测的智能平台。该平台能够从血液样本中提取荧光特征并进行 Cr(VI) 浓度定量分析。
+
+## 项目结构
+Cr-detection/
+├── a_pyqt_test/      # PyQt5 界面和可视化
+├── data_and_results/ # 存放实验数据和结果
+├── dataset/          # 训练数据处理
+└── test/          # 部分训练代码
+
+
